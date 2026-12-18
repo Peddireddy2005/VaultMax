@@ -1,4 +1,4 @@
-const PRODUCTION_API_BASE = "https://expense-tracker-iyev.onrender.com/";
+const PRODUCTION_API_BASE = "https://vaultmax.onrender.com/";
 const LOCAL_API_BASE = "http://localhost:3000/";
 
 // Running from localhost talks to a local backend; every other host uses production.
